@@ -7,6 +7,11 @@ import { ujFilm, beolvas } from "./filmkezeles.js";
 // const adat2 = await(ujFilm());
 // console.log(adat2.toString());
 
+const adat3 = await(ujFilm());
+console.log(adat3.toString());
+console.log("_________________");
+
+
 // let filmekLista = beolvas();
 // filmekLista.forEach(film => {
 //     console.log(film.toString());
